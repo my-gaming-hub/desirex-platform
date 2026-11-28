@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#100b18">
+<title>DesireX — Founded by JB</title>
+<style>
+:root{--bg:#0d0a12;--panel:#17111f;--panel2:#21172d;--line:#34263f;--text:#f7f1fb;--muted:#b8a9c5;--purple:#a970f5;--pink:#e58acb;--gold:#e7c28d}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 75% -10%,#39204e 0,transparent 34%),var(--bg);color:var(--text);font:15px/1.5 Inter,system-ui,-apple-system,Segoe UI,sans-serif}
+button,input{font:inherit}button{cursor:pointer}.wrap{max-width:1180px;margin:auto;padding:0 22px}
+header{position:sticky;top:0;z-index:5;background:#0d0a12eF;backdrop-filter:blur(18px);border-bottom:1px solid #ffffff12}
+.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:18px}.brand{display:flex;align-items:center;gap:11px;text-decoration:none;color:var(--text)}
+.mark{width:42px;height:42px;border-radius:14px;display:grid;place-items:center;background:linear-gradient(145deg,#5a347d,#21152e);border:1px solid #b98aff88;color:#ead8ff;font-weight:900;letter-spacing:-2px;font-size:19px;box-shadow:0 8px 30px #8e4dd522}
+.brandname{font-size:20px;font-weight:900;letter-spacing:2px}.founder{font-size:9px;color:var(--muted);letter-spacing:2px}
+.navlinks{display:flex;align-items:center;gap:22px}.navlinks button,.mobilemenu{background:none;border:0;color:var(--muted);padding:8px 0}.navlinks button:hover,.navlinks button.active{color:#fff}
+.actions{display:flex;gap:10px;align-items:center}.btn{border:1px solid var(--line);border-radius:12px;padding:10px 15px;color:var(--text);background:#ffffff08;font-weight:700}.btn.primary{border:0;background:linear-gradient(110deg,#9b5be6,#c16dc5);color:white;box-shadow:0 8px 24px #a65fe533}.btn:hover{filter:brightness(1.12)}.mobilemenu{display:none;font-size:22px}
+.hero{padding:76px 0 56px;display:grid;grid-template-columns:1.15fr .85fr;gap:44px;align-items:center}.eyebrow{color:#d3a9ff;text-transform:uppercase;letter-spacing:3px;font-size:11px;font-weight:800}
+h1{font-size:clamp(42px,6vw,76px);line-height:1.02;letter-spacing:-3px;margin:16px 0 20px}.gradient{background:linear-gradient(100deg,#fff,#d9b8ff 55%,#e8a2d4);-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{font-size:18px;color:var(--muted);max-width:590px}.heroBtns{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.trust{font-size:11px;color:#95869f;margin-top:22px}
+.heroVisual{min-height:350px;border:1px solid #8f62ad55;border-radius:28px;background:linear-gradient(145deg,#291a37,#130e1b 65%);padding:24px;position:relative;overflow:hidden;box-shadow:0 30px 90px #0008}
+.heroVisual:before,.heroVisual:after{content:"";position:absolute;border-radius:50%;filter:blur(2px)}.heroVisual:before{width:260px;height:260px;background:#9e5cdd2b;right:-50px;top:-70px}.heroVisual:after{width:180px;height:180px;background:#e58acb22;left:-60px;bottom:-80px}
+.visualTop{display:flex;justify-content:space-between;color:#d9c6e7;font-size:11px;letter-spacing:2px;position:relative}.visualCenter{position:absolute;inset:75px 25px 25px;display:grid;place-items:center;text-align:center}.monogram{width:132px;height:132px;border-radius:38px;border:1px solid #c99aff88;background:linear-gradient(145deg,#69418c,#20132b);display:grid;place-items:center;font-size:58px;font-weight:900;letter-spacing:-8px;color:#f0dcff;box-shadow:0 20px 65px #0008}.visualCenter h2{margin:18px 0 4px;letter-spacing:5px}.visualCenter p{margin:0;color:#bba9c8;font-size:12px;letter-spacing:2px}
+.section{padding:36px 0 62px}.sectionHead{display:flex;justify-content:space-between;align-items:end;gap:18px;margin-bottom:22px}.sectionHead h2{font-size:28px;letter-spacing:-1px;margin:4px 0}.sectionHead p{margin:0;color:var(--muted)}
+.pills{display:flex;gap:8px;flex-wrap:wrap;margin:20px 0}.pill{border:1px solid var(--line);background:#ffffff08;color:var(--muted);border-radius:99px;padding:8px 13px}.pill.active{background:#9d60d52b;border-color:#a970f5;color:#fff}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.creator{border:1px solid var(--line);border-radius:18px;background:linear-gradient(160deg,#1d1526,#120e18);overflow:hidden}.cover{height:142px;background:radial-gradient(circle at 75% 20%,#aa70d455,transparent 35%),linear-gradient(130deg,#49305b,#21152d 65%,#17111f);display:flex;align-items:end;padding:16px}.cover.alt{background:radial-gradient(circle at 30% 20%,#db88b355,transparent 35%),linear-gradient(130deg,#60304f,#24152b)}.cover.third{background:radial-gradient(circle at 70% 25%,#7d8bd055,transparent 35%),linear-gradient(130deg,#34405e,#1b172b)}
+.avatar{width:54px;height:54px;border-radius:18px;border:2px solid #ffffff99;background:#2a1b38;display:grid;place-items:center;font-weight:900;font-size:18px;box-shadow:0 5px 20px #0008}.creatorBody{padding:15px}.creatorTitle{display:flex;justify-content:space-between;gap:10px;align-items:center}.creatorTitle h3{font-size:16px;margin:0}.verified{color:#c8a0ff;font-size:11px}.creatorBody p{font-size:13px;color:var(--muted);margin:8px 0 13px}.meta{display:flex;justify-content:space-between;color:#a997b5;font-size:11px}.tag{font-size:10px;padding:4px 8px;border:1px solid #684a7e;border-radius:99px;color:#d8b7f7}
+.featureRow{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.feature{padding:20px;border-radius:17px;border:1px solid var(--line);background:#17111f}.feature .icon{font-size:23px}.feature h3{margin:12px 0 6px}.feature p{margin:0;color:var(--muted);font-size:13px}
+footer{border-top:1px solid #ffffff14;padding:28px 0 38px;color:#a997b5;font-size:12px}.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.foot strong{color:#e4d4f2;letter-spacing:2px}
+.modal{position:fixed;inset:0;background:#050308d9;display:none;place-items:center;padding:18px;z-index:20}.modal.show{display:grid}.dialog{width:min(460px,100%);border:1px solid #6d4d82;border-radius:22px;background:#17111f;padding:24px;box-shadow:0 30px 100px #000b}.dialog h2{margin:0 0 8px}.dialog p{color:var(--muted);font-size:13px}.field{width:100%;margin:8px 0;padding:12px 13px;border:1px solid var(--line);border-radius:11px;background:#0f0b15;color:white}.close{float:right;background:none;border:0;color:#bca9c9;font-size:23px}.notice{border:1px solid #735a36;background:#2b2115;color:#e8d0a7;padding:12px;border-radius:12px;font-size:12px;margin:16px 0}
+.age{position:fixed;inset:0;background:#09060e;z-index:50;display:grid;place-items:center;padding:20px}.ageCard{max-width:480px;width:100%;padding:30px;border:1px solid #76518f;border-radius:24px;background:linear-gradient(145deg,#21162d,#100c16);text-align:center}.ageCard .mark{margin:auto;width:66px;height:66px;font-size:27px}.ageCard h1{font-size:35px;letter-spacing:-1px;margin:18px 0 10px}.ageCard p{color:var(--muted);font-size:13px}.ageActions{display:flex;gap:10px;justify-content:center;margin-top:20px}.small{font-size:10px!important;color:#8f8299!important}
+#dashboard{display:none}.dashPanel{padding:22px;border:1px solid var(--line);border-radius:18px;background:#17111f}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:18px 0}.stat{padding:16px;border:1px solid var(--line);border-radius:14px;background:#100c16}.stat b{display:block;font-size:24px}.stat span{color:var(--muted);font-size:11px}
+@media(max-width:760px){.hero{grid-template-columns:1fr;padding-top:48px;gap:28px}.heroVisual{min-height:300px}.grid{grid-template-columns:1fr}.featureRow{grid-template-columns:1fr}.navlinks{display:none}.mobilemenu{display:block}.actions .btn:not(.primary){display:none}.sectionHead{align-items:start;flex-direction:column}.stats{grid-template-columns:1fr 1fr}}
+</style>
+</head>
+<body>
+<div class="age" id="ageGate">
+  <div class="ageCard">
+    <div class="mark">JB</div>
+    <div class="eyebrow" style="margin-top:18px">Founded by JB</div>
+    <h1>Welcome to <span class="gradient">DesireX</span></h1>
+    <p>This is an adult creator-platform prototype intended only for adults aged 18 or older (or the higher legal age where they live). No explicit material is displayed here.</p>
+    <div class="notice">Age confirmation on this demo is only a front-end preview. It is <b>not legal age verification</b> and does not authorize access to adult content.</div>
+    <div class="ageActions"><button class="btn primary" onclick="confirmAge()">I confirm I am an adult</button><button class="btn" onclick="leaveSite()">Exit</button></div>
+    <p class="small">By continuing, you confirm you meet the legal age requirement in your location.</p>
+  </div>
+</div>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#" onclick="showPage('home');return false"><div class="mark">JB</div><div><div class="brandname">DESIREX</div><div class="founder">FOUNDED BY JB</div></div></a>
+    <nav class="navlinks"><button class="active" data-page="home" onclick="showPage('home')">Discover</button><button data-page="creators" onclick="showPage('creators')">Creators</button><button data-page="safety" onclick="showPage('safety')">Safety</button></nav>
+    <div class="actions"><button class="btn" onclick="openModal('login')">Log in</button><button class="btn primary" onclick="openModal('join')">Join DesireX</button><button class="mobilemenu" onclick="showPage('creators')">☰</button></div>
+  </div>
+</header>
+<main id="homePage">
+  <div class="wrap">
+    <section class="hero">
+      <div><div class="eyebrow">A creator-first membership experience</div><h1>Your space.<br><span class="gradient">Your audience.</span></h1><p class="lead">A premium home for independent creators and the communities that support them. Built around choice, privacy, transparency and control.</p><div class="heroBtns"><button class="btn primary" onclick="openModal('join')">Create an account ↗</button><button class="btn" onclick="showPage('safety')">Our safety standards</button></div><div class="trust">18+ platform concept · Creator consent first · Privacy by design</div></div>
+      <div class="heroVisual"><div class="visualTop"><span>DESIREX / JB</span><span>CREATOR CLUB</span></div><div class="visualCenter"><div><div class="monogram">JB</div><h2>DESIREX</h2><p>FOUNDED BY JB</p></div></div></div>
+    </section>
+    <section class="section">
+      <div class="sectionHead"><div><div class="eyebrow">Discover</div><h2>Featured creator profiles</h2><p>Sample profiles only — no real creators or adult content are shown.</p></div><button class="btn" onclick="showPage('creators')">Explore creators →</button></div>
+      <div class="pills"><button class="pill active" onclick="filterCards('all',this)">All</button><button class="pill" onclick="filterCards('art',this)">Art & lifestyle</button><button class="pill" onclick="filterCards('fitness',this)">Fitness</button><button class="pill" onclick="filterCards('music',this)">Music</button></div>
+      <div class="grid" id="creatorGrid">
+        <article class="creator" data-category="art"><div class="cover"><div class="avatar">AL</div></div><div class="creatorBody"><div class="creatorTitle"><h3>Alex Lane</h3><span class="verified">✦ Sample</span></div><p>Art, behind-the-scenes projects and creative updates.</p><div class="meta"><span>Art & lifestyle</span><span class="tag">Preview profile</span></div></div></article>
+        <article class="creator" data-category="fitness"><div class="cover alt"><div class="avatar">MK</div></div><div class="creatorBody"><div class="creatorTitle"><h3>Morgan Kai</h3><span class="verified">✦ Sample</span></div><p>Training diaries, wellness routines and motivation.</p><div class="meta"><span>Fitness</span><span class="tag">Preview profile</span></div></div></article>
+        <article class="creator" data-category="music"><div class="cover third"><div class="avatar">JR</div></div><div class="creatorBody"><div class="creatorTitle"><h3>Jordan Rivers</h3><span class="verified">✦ Sample</span></div><p>Studio sessions, music previews and live updates.</p><div class="meta"><span>Music</span><span class="tag">Preview profile</span></div></div></article>
+      </div>
+    </section>
+    <section class="section"><div class="sectionHead"><div><div class="eyebrow">Built on trust</div><h2>Designed with responsibility</h2></div></div><div class="featureRow">
+      <div class="feature"><div class="icon">🛡️</div><h3>Safety comes first</h3><p>Planned age and identity checks, consent records, reporting and moderation workflows.</p></div>
+      <div class="feature"><div class="icon">🔒</div><h3>Privacy by design</h3><p>Private account controls, secure authentication and careful handling of personal data.</p></div>
+      <div class="feature"><div class="icon">✦</div><h3>Creator control</h3><p>Clear membership terms, transparent earnings and tools to manage content and subscribers.</p></div>
+    </div></section>
+  </div>
+</main>
+<main id="creatorsPage" style="display:none"><div class="wrap section"><div class="eyebrow">Creator directory</div><h1 style="font-size:44px">Meet the <span class="gradient">creators.</span></h1><p class="lead">These are fictional sample profiles for the prototype. Creator onboarding will require adult age and identity verification, consent checks and policy approval.</p><div class="grid" style="margin-top:28px">
+  <article class="creator"><div class="cover"><div class="avatar">AL</div></div><div class="creatorBody"><h3>Alex Lane <span class="verified">✦ Sample</span></h3><p>Art, creative process and lifestyle updates.</p><button class="btn" onclick="openModal('join')">Memberships coming soon</button></div></article>
+  <article class="creator"><div class="cover alt"><div class="avatar">MK</div></div><div class="creatorBody"><h3>Morgan Kai <span class="verified">✦ Sample</span></h3><p>Fitness, wellness and training diaries.</p><button class="btn" onclick="openModal('join')">Memberships coming soon</button></div></article>
+  <article class="creator"><div class="cover third"><div class="avatar">JR</div></div><div class="creatorBody"><h3>Jordan Rivers <span class="verified">✦ Sample</span></h3><p>Music, studio sessions and creative updates.</p><button class="btn" onclick="openModal('join')">Memberships coming soon</button></div></article>
+</div></div></main>
+<main id="safetyPage" style="display:none"><div class="wrap section"><div class="eyebrow">Trust & compliance</div><h1 style="font-size:44px">Safety is <span class="gradient">not optional.</span></h1><p class="lead">DesireX is currently a non-production prototype. Before launch, the operator must implement and independently verify the following controls.</p><div class="featureRow" style="margin-top:28px">
+<div class="feature"><h3>Adult-only access</h3><p>Use a qualified age-assurance provider appropriate to each country. A simple checkbox is not sufficient.</p></div>
+<div class="feature"><h3>Creator verification</h3><p>Verify identity, age, ownership and documented consent for every person depicted. Reject content without valid authorization.</p></div>
+<div class="feature"><h3>Moderation & reporting</h3><p>Provide accessible reporting, rapid review, evidence preservation where lawful and a clear appeals process.</p></div>
+<div class="feature"><h3>Privacy & security</h3><p>Minimize sensitive data, encrypt it, restrict staff access and publish retention and deletion policies.</p></div>
+<div class="feature"><h3>Payment approval</h3><p>Obtain written approval from a payment provider that explicitly accepts the intended adult-content business model.</p></div>
+<div class="feature"><h3>Country-by-country review</h3><p>Check local age, content, consumer, privacy, tax and recordkeeping laws before making any market available.</p></div>
+</div><div class="notice">Do not upload, publish, sell or distribute explicit content through this prototype. It has no backend, real age verification, payments or content-hosting service.</div></div></main>
+<main id="dashboard"><div class="wrap section"><div class="eyebrow">Preview workspace</div><h1 style="font-size:42px">Creator <span class="gradient">dashboard.</span></h1><p class="lead">A visual preview only. No real accounts or earnings are connected.</p><div class="dashPanel"><h2>Welcome to your workspace</h2><div class="stats"><div class="stat"><b>0</b><span>Subscribers</span></div><div class="stat"><b>$0.00</b><span>Estimated earnings</span></div><div class="stat"><b>0</b><span>Published posts</span></div></div><button class="btn primary" onclick="openModal('join')">Creator onboarding — coming soon</button></div></div></main>
+<footer><div class="wrap foot"><div><strong>DESIREX · JB</strong><div>Founded by JB · Independent creator platform concept</div></div><div>18+ concept · Safety first · Privacy matters</div><div>© <span id="year"></span> DesireX</div></div></footer>
+<div class="modal" id="modal"><div class="dialog"><button class="close" onclick="closeModal()">×</button><div class="eyebrow">DESIREX · JB</div><h2 id="modalTitle">Join DesireX</h2><p id="modalText">Account creation will be enabled after secure backend, age-assurance and compliance services are connected.</p><div class="notice">Prototype only: this form does not create an account or collect data.</div><input class="field" placeholder="Email address" type="email" disabled><input class="field" placeholder="Password" type="password" disabled><button class="btn primary" style="width:100%;margin-top:8px" onclick="closeModal()">Got it</button></div></div>
+<script>
+function confirmAge(){sessionStorage.setItem('desirexAdultPreview','yes');document.getElementById('ageGate').style.display='none'}
+function leaveSite(){document.body.innerHTML='<main style="min-height:100vh;display:grid;place-items:center;text-align:center;padding:24px"><div><h1>Thanks for visiting.</h1><p>This preview is for adults only.</p></div></main>'}
+if(sessionStorage.getItem('desirexAdultPreview')==='yes')document.getElementById('ageGate').style.display='none';
+function showPage(page){['home','creators','safety'].forEach(p=>document.getElementById(p+'Page').style.display=p===page?'block':'none');document.getElementById('dashboard').style.display='none';document.querySelectorAll('.navlinks button').forEach(b=>b.classList.toggle('active',b.dataset.page===page));window.scrollTo({top:0,behavior:'smooth'})}
+function filterCards(category,button){document.querySelectorAll('.pill').forEach(p=>p.classList.remove('active'));button.classList.add('active');document.querySelectorAll('#creatorGrid .creator').forEach(card=>card.style.display=category==='all'||card.dataset.category===category?'block':'none')}
+function openModal(type){document.getElementById('modalTitle').textContent=type==='login'?'Log in to DesireX':'Join DesireX';document.getElementById('modalText').textContent=type==='login'?'Secure sign-in will be added when the authentication backend is connected.':'Creator and member registration will open after verification and compliance systems are ready.';document.getElementById('modal').classList.add('show')}
+function closeModal(){document.getElementById('modal').classList.remove('show')}
+document.getElementById('year').textContent=new Date().getFullYear();
+</script>
+</body>
+</html>
